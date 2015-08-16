@@ -1,1 +1,1 @@
-Welcome to the Blog wiki!
+Welcome to Fred's Blog wiki!
